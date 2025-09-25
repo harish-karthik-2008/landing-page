@@ -1,0 +1,52 @@
+.book{
+     background: url("pexels-jean-christophe-andre-1336424-2575000.jpg") no-repeat center center/cover;
+      height: 120vh;
+      position: relative;
+}
+    .booking {
+      padding: 50px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      width:400px;
+      text-align: center;
+      margin-left: 400px;
+      margin-top: 0px;
+    }
+    .booking h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .booking input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .booking button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #2575fc;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .booking button:hover {
+      background: #1a5edb;
+    }
+    .booking a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+
+    .booking a:hover {
+      text-decoration: underline;
+    }
+
